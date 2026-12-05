@@ -9,6 +9,7 @@
 
 
 *{
+
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -86,3 +87,205 @@ width: 100%;
         cursor: pointer;
     }
 }
+
+.navbar {
+    flex-wrap: wrap;
+    padding: 18px 20px;
+    gap: 15px;
+}
+
+.nav-logo {
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-logo img {
+    width: 36px;
+}
+
+.nav-logo h2 {
+    font-size: 24px;
+}
+
+.nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+    gap: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+}
+
+.nav-links a {
+    font-size: 14px;
+}
+
+.nav-icons {
+    gap: 18px;
+}
+
+.nav-icons img {
+    width: 20px;
+    height: 20px;
+}
+
+.banner {
+    justify-content: center;
+    padding: 30px 20px;
+    min-height: 500px;
+}
+
+.card {
+    min-height: auto;
+    padding: 32px 24px;
+}
+
+.card h3 {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.card h1 {
+    font-size: 32px;
+    line-height: 1.25;
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+.card p br {
+    display: none;
+}
+
+.card button {
+    padding: 18px 45px;
+    font-size: 14px;
+    width: 100%;
+}
+
+
+@media (min-width: 768px) {
+    .navbar {
+        flex-wrap: nowrap;
+        padding: 22px 30px;
+    }
+
+    .nav-logo img {
+        width: 45px;
+    }
+
+    .nav-logo h2 {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        order: 0;
+        width: auto;
+        gap: 35px;
+        padding-top: 0;
+        border-top: none;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    .nav-icons {
+        gap: 25px;
+    }
+
+    .nav-icons img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .banner {
+        justify-content: flex-end;
+        padding: 40px 30px;
+        min-height: 600px;
+    }
+
+    .card {
+        max-width: 520px;
+        padding: 45px 32px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .card h1 {
+        font-size: 42px;
+    }
+
+    .card p {
+        font-size: 16px;
+        margin-bottom: 36px;
+    }
+
+    .card button {
+        width: auto;
+        padding: 20px 60px;
+        font-size: 16px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .navbar {
+        padding: 25px 50px;
+    }
+
+    .nav-logo img {
+        width: 50px;
+    }
+
+    .nav-logo h2 {
+        font-size: 34px;
+    }
+
+    .nav-links {
+        gap: 60px;
+    }
+
+    .nav-icons {
+        gap: 45px;
+    }
+
+    .banner {
+        min-height: 716px;
+        padding: 40px 58px 40px 40px;
+    }
+
+    .card {
+        max-width: 643px;
+        min-height: 443px;
+        padding: 60px 40px 35px 40px;
+    }
+
+    .card h1 {
+        font-size: 52px;
+    }
+
+    .card p {
+        font-size: 18px;
+        margin-bottom: 46px;
+    }
+
+    .card p br {
+        display: inline;
+    }
+
+    .card button {
+        padding: 25px 72px;
+    }
+}
+
+
+
+
+
+
