@@ -553,3 +553,59 @@ body {
         padding: 12px 74px;
     }
 }
+  
+
+
+.inspirations-section {
+  background-color: #FCF8F3;
+  width: 100%;
+  padding: 44px 0;
+
+  .inspiration-inner {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    padding-left: 100px;
+  }
+
+  .inspiration-info {
+  
+    max-width: 422px;
+
+    h2 {
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 48px;
+      color: #3a3a3a;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 24px;
+      color: #616161;
+      margin-bottom: 25px;
+    }
+
+    .button {
+      background-color: var(--dark);
+      color: #ffffff;
+      border: none;
+      padding: 12px 36px;
+      font-size: 16px;
+      font-weight: 600;
+      
+    }
+  }
+
+  .inspiration-images {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+
+    img {
+      display: block;
+    }
+  }
+}
