@@ -557,55 +557,522 @@ body {
 
 
 .inspirations-section {
-  background-color: #FCF8F3;
-  width: 100%;
-  padding: 44px 0;
+    background-color: #FCF8F3;
+    width: 100%;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+}
 
-  .inspiration-inner {
+.inspirations-section .inspiration-inner {
     display: flex;
-    align-items: center;
-    gap: 42px;
-    padding-left: 100px;
-  }
-
-  .inspiration-info {
-  
-    max-width: 422px;
-
-    h2 {
-      font-size: 30px;
-      font-weight: 700;
-      line-height: 48px;
-      color: #3a3a3a;
-      margin-bottom: 8px;
-    }
-
-    p {
-      font-size: 16px;
-      font-weight: 500;
-      line-height: 24px;
-      color: #616161;
-      margin-bottom: 25px;
-    }
-
-    .button {
-      background-color: var(--dark);
-      color: #ffffff;
-      border: none;
-      padding: 12px 36px;
-      font-size: 16px;
-      font-weight: 600;
-      
-    }
-  }
-
-  .inspiration-images {
-    display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    gap: 24px;
+    gap: 28px;
+}
 
-    img {
-      display: block;
+.inspirations-section .inspiration-info {
+    width: 100%;
+}
+
+.inspirations-section .inspiration-info h2 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #3a3a3a;
+    margin-bottom: 10px;
+}
+
+.inspirations-section .inspiration-info p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #616161;
+    margin-bottom: 24px;
+}
+
+.inspirations-section .inspiration-info p br {
+    display: none;
+}
+
+.inspirations-section .inspiration-info .button {
+    background-color: var(--dark);
+    color: #ffffff;
+    border: none;
+    padding: 12px 36px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.inspirations-section .inspiration-info .button:hover {
+    opacity: 0.9;
+}
+
+.inspirations-section .inspiration-images {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.inspirations-section .inspiration-images img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+@media (min-width: 768px) {
+    .inspirations-section {
+        padding: 44px 32px;
     }
-  }
+
+    .inspirations-section .inspiration-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+    }
+
+    .inspirations-section .inspiration-info {
+        width: 34%;
+    }
+
+    .inspirations-section .inspiration-info h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .inspirations-section .inspiration-info p {
+        font-size: 15px;
+    }
+
+    .inspirations-section .inspiration-images {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 16px;
+        width: 66%;
+    }
+
+    .inspirations-section .inspiration-images img:first-child {
+        width: 53%;
+        height: 430px;
+    }
+
+    .inspirations-section .inspiration-images img:last-child {
+        width: 47%;
+        height: 360px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .inspirations-section {
+        padding: 44px 50px;
+    }
+
+    .inspirations-section .inspiration-inner {
+        gap: 36px;
+    }
+
+    .inspirations-section .inspiration-info {
+        width: 35%;
+        max-width: 422px;
+    }
+
+    .inspirations-section .inspiration-info h2 {
+        font-size: 40px;
+        line-height: 48px;
+        margin-bottom: 8px;
+    }
+
+    .inspirations-section .inspiration-info p {
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 25px;
+    }
+
+    .inspirations-section .inspiration-info p br {
+        display: inline;
+    }
+
+    .inspirations-section .inspiration-images {
+        gap: 24px;
+        width: 65%;
+    }
+
+    .inspirations-section .inspiration-images img:first-child {
+        width: 52%;
+        height: 550px;
+    }
+
+    .inspirations-section .inspiration-images img:last-child {
+        width: 48%;
+        height: 460px;
+    }
+}
+
+
+
+
+
+.gallery-section {
+    width: 100%;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.gallery-title {
+    text-align: center;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.gallery-title p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #616161;
+    margin-bottom: 4px;
+}
+
+.gallery-title h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #3a3a3a;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.gallery-left,
+.gallery-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+}
+
+.gallery-row {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.gallery-row img {
+    width: calc(50% - 6px);
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    min-width: 0;
+}
+
+.gallery-center {
+    width: 100%;
+    min-width: 0;
+}
+
+.gallery-center img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+
+@media (min-width: 768px) {
+    .gallery-section {
+        padding: 50px 0 40px 0;
+    }
+
+    .gallery-title {
+        margin-bottom: -14px;
+    }
+
+    .gallery-title p {
+        font-size: 18px;
+    }
+
+    .gallery-title h2 {
+        font-size: 34px;
+    }
+
+    .gallery-grid {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .gallery-left,
+    .gallery-right {
+        flex: 1;
+        gap: 12px;
+    }
+
+    .gallery-center {
+        flex: 0.65;
+    }
+
+    .gallery-left .gallery-row:first-child,
+    .gallery-right .gallery-row:first-child {
+        align-items: flex-end;
+        gap: 12px;
+    }
+
+    .gallery-left .gallery-row:last-child,
+    .gallery-right .gallery-row:last-child {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .gallery-row img,
+    .gallery-center img {
+        height: auto;
+    }
+
+    .gallery-left .gallery-row:first-child img:first-child { width: 18%; }
+    .gallery-left .gallery-row:first-child img:last-child { width: 82%; }
+    .gallery-left .gallery-row:last-child img:first-child { width: 38%; }
+    .gallery-left .gallery-row:last-child img:last-child { width: 62%; }
+
+    .gallery-right .gallery-row:first-child img:first-child { width: 58%; }
+    .gallery-right .gallery-row:first-child img:last-child { width: 42%; }
+    .gallery-right .gallery-row:last-child img:first-child { width: 42%; }
+    .gallery-right .gallery-row:last-child img:last-child { width: 58%; }
+}
+
+
+@media (min-width: 1024px) {
+    .gallery-section {
+        padding: 60px 0 50px 0;
+    }
+
+    .gallery-title {
+        margin-bottom: -24px;
+    }
+
+    .gallery-title p {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .gallery-title h2 {
+        font-size: 40px;
+    }
+
+    .gallery-grid,
+    .gallery-left,
+    .gallery-right,
+    .gallery-left .gallery-row:first-child,
+    .gallery-right .gallery-row:first-child,
+    .gallery-left .gallery-row:last-child,
+    .gallery-right .gallery-row:last-child {
+        gap: 16px;
+    }
+}
+
+
+
+.footer {
+    width: 100%;
+    border-top: 1px solid #D9D9D9;
+    padding: 40px 20px 30px 20px;
+    background-color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #D9D9D9;
+}
+
+.footer-brand h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 16px;
+}
+
+.footer-brand p {
+    font-size: 15px;
+    font-weight: 400;
+    color: #9F9F9F;
+    line-height: 24px;
+}
+
+.footer-links h4,
+.footer-newsletter h4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #9F9F9F;
+    margin-bottom: 18px;
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #000000;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--dark);
+}
+
+.newsletter-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.newsletter-form input {
+    border: none;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 4px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    width: 100%;
+    max-width: 220px;
+}
+
+.newsletter-form input::placeholder {
+    color: #9F9F9F;
+}
+
+.newsletter-form button {
+    background: none;
+    border: none;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    color: var(--dark);
+    border-bottom-color: var(--dark);
+}
+
+.footer-bottom {
+    padding-top: 24px;
+}
+
+.footer-bottom p {
+    font-size: 15px;
+    font-weight: 400;
+    color: #000000;
+}
+
+
+@media (min-width: 768px) {
+    .footer {
+        padding: 48px 40px 35px 40px;
+    }
+
+    .footer-top {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 32px;
+    }
+
+    .footer-brand {
+        width: 45%;
+    }
+
+    .footer-links {
+        width: 22%;
+    }
+
+    .footer-newsletter {
+        width: 100%;
+    }
+
+    .footer-links ul {
+        gap: 24px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .footer {
+        padding: 48px 100px 38px 100px;
+    }
+
+    .footer-top {
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        padding-bottom: 48px;
+        gap: 40px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-newsletter {
+        width: auto;
+    }
+
+    .footer-brand h2 {
+        margin-bottom: 50px;
+    }
+
+    .footer-brand p {
+        font-size: 16px;
+    }
+
+    .footer-links h4,
+    .footer-newsletter h4 {
+        margin-bottom: 55px;
+    }
+
+    .footer-links ul {
+        gap: 46px;
+    }
+
+    .footer-links a {
+        font-size: 16px;
+    }
+
+    .newsletter-form {
+        flex-wrap: nowrap;
+        gap: 11px;
+    }
+
+    .newsletter-form input {
+        width: 200px;
+    }
+
+    .footer-bottom {
+        padding-top: 35px;
+    }
+
+    .footer-bottom p {
+        font-size: 16px;
+    }
 }
